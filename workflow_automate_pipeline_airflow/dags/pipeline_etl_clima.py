@@ -96,7 +96,7 @@ def transform_data(**kwargs):
                 "data_coleta": datetime.utcfromtimestamp(registry['dt']).strftime('%Y-%m-%d %H:%M:%S'),
                 "temperatura_celsius": round(registry['main']['temp'] - 273.15, 2),
                 "sensacao_termica": round(registry['main']['feels_like'] - 273.15, 2),
-                "temp_minima": round(registry['main']['temp_min'] - 273.75, 2),
+                "temp_minima": round(registry['main']['temp_min'] - 273.15, 2),
                 "temp_maxima": round(registry['main']['temp_max'] - 273.15, 2),
                 "umidade": registry['main']['humidity'],
                 "pressao": registry['main']['pressure'],
