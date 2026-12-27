@@ -1,55 +1,46 @@
-# 📊 Projetos de Ciência de Dados
+# Engenharia e Ciência de Dados
 
-Repositório destinado a aplicações e exercícios desenvolvidos com ferramentas de Python para **Machine Learning** e **Inteligência Artificial**, voltados para **Ciência de Dados**.
+Projetos práticos de dados em Python e SQL: orquestração de pipelines, data warehouse, SQL analítico, estatística e machine learning. Cada pasta é independente.
 
-## 🎯 Sobre o Repositório
+Por [Davi Oliveira](https://davioliveira.tech), Engenharia de Dados e IA Aplicada, para negócios.
 
-Este repositório contém uma coleção de projetos práticos e exercícios que demonstram a aplicação de técnicas de ciência de dados em diferentes domínios e problemas reais. Cada projeto é desenvolvido com foco em boas práticas de programação, análise exploratória de dados e implementação de algoritmos de machine learning.
+---
 
-## 🛠️ Tecnologias Utilizadas
+## Engenharia de Dados
 
-- **Python** - Linguagem principal
-- **Pandas** - Manipulação e análise de dados
-- **NumPy** - Computação numérica
-- **Matplotlib/Seaborn** - Visualização de dados
-- **Scikit-learn** - Machine Learning
-- **Jupyter Notebooks** - Desenvolvimento interativo
-- **TensorFlow/Keras** - Deep Learning
-- **Plotly** - Visualizações interativas
+| Projeto | O que faz | Stack |
+|---|---|---|
+| [Pipeline ETL com Airflow](workflow_automate_pipeline_airflow) | Coleta agendada do clima de 10 cidades brasileiras pela API do OpenWeatherMap, com retentativas, transformação em Python e carga em banco. | Airflow, Docker, SQLite |
+| [Data warehouse de e-commerce](cases_studies_business_analytics_machine_learning/ecommerce_analytics_model) | Modelo estrela com uma tabela fato e quatro dimensões, carregado por funções PL/pgSQL com dados simulados. | PostgreSQL, PL/pgSQL, Docker |
+| [Relatórios sobre o data warehouse](cases_studies_business_analytics_machine_learning/extracting_reports_data_warehouse) | Consultas analíticas, view materializada e auditoria de alterações por trigger. | PostgreSQL, SQL |
+| [Análise geoespacial](geospatial_duckdb_analytics) | SQL espacial sobre 6,4 milhões de edifícios do Ceará e 3,1 milhões do Uruguai, lidos de GeoParquet no S3. | DuckDB, GeoPandas |
 
-### 📈 Análise Exploratória de Dados
-Projetos focados em técnicas de EDA, visualização de dados e insights estatísticos.
+## Análise e Machine Learning
 
-### 🤖 Machine Learning
-Implementação de algoritmos de aprendizado supervisionado e não supervisionado para diferentes tipos de problemas.
+| Projeto | O que faz |
+|---|---|
+| [Manutenção preditiva](predictive_maintenance_ml_template) | Prevê a necessidade de manutenção em máquinas a partir de 178 sensores IoT. |
+| [Segmentação RFM](rfm_customer_segmentation) | Segmenta clientes de um e-commerce brasileiro, com dashboard interativo. |
+| [Análise de sentimento](sentiment_analysis_template) | Classifica avaliações de usuários com NLP e Naive Bayes. |
+| [Teste A/B geoespacial](geo_marketing_ab_test) | Compara a conversão de dois grupos com testes estatísticos. |
+| [Expectativa de vida](socioeconomic_life_expectancy_statistical_modeling) | Modela a relação entre indicadores socioeconômicos e expectativa de vida. |
+| [Codificação de variáveis categóricas](categorical_encoding_comparative_study) | Compara técnicas de encoding e o efeito delas nos modelos. |
 
-### 🧠 Deep Learning
-Projetos utilizando redes neurais para tarefas como classificação de imagens, processamento de linguagem natural e previsão de séries temporais.
+## Fundamentos
 
-### 📊 Análise Preditiva
-Modelos de previsão e forecasting aplicados a dados reais.
+[Distribuição normal](business_analytics_normal_distribution) · [PCA](pca_eigenvalues_eigenvectors) · [Espaço vetorial](py_vector_space) · [Matrizes em deep learning](deep-learning-matrices) · [Exercícios de estatística](mathematical_exercises_statistics)
 
-## 🎓 Exercícios e Estudos
+---
 
-Além dos projetos principais, o repositório contém exercícios práticos organizados por área de conhecimento:
+## Como executar
 
-- **Estatística Descritiva**
-- **Pré-processamento de Dados**
-- **Feature Engineering**
-- **Validação de Modelos**
-- **Otimização de Hiperparâmetros**
+```bash
+git clone https://github.com/davilimaoliveira7/data_science_projects.git
+cd data_science_projects/<projeto>
+```
 
-## 🎯 Objetivos de Aprendizado
+O README de cada projeto traz os pré-requisitos e os passos. A maioria dos notebooks tem um `requirements.txt` próprio; o pipeline e o data warehouse sobem com Docker Compose.
 
-- Aplicar técnicas de análise exploratória de dados
-- Implementar algoritmos de machine learning
-- Desenvolver pipelines de dados eficientes
-- Criar visualizações informativas e insights acionáveis
-- Praticar boas práticas de desenvolvimento em ciência de dados
+---
 
-## 🔗 Links Úteis
-
-- [Documentação do Pandas](https://pandas.pydata.org/docs/)
-- [Scikit-learn User Guide](https://scikit-learn.org/stable/user_guide.html)
-- [Kaggle Learn](https://www.kaggle.com/learn)
-- [Towards Data Science](https://towardsdatascience.com/)
+Veja também: [projetos de backend em Python](https://github.com/davilimaoliveira7/python-projects) · [portfólio](https://davioliveira.tech) · [LinkedIn](https://www.linkedin.com/in/davilimaoliveira7)
